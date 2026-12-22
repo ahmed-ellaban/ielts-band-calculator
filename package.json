@@ -1,0 +1,10 @@
+{
+  "name": "ielts-band-calculator",
+  "version": "1.0.0",
+  "description": "IELTS Listening raw score to band, and the overall IELTS band from four skills",
+  "type": "module",
+  "exports": "./index.js",
+  "scripts": { "test": "node --test" },
+  "homepage": "https://theieltslisteningtest.com/ielts-listening-band-calculator",
+  "license": "MIT"
+}
